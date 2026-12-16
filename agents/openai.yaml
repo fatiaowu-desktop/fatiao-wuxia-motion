@@ -1,0 +1,4 @@
+interface:
+  display_name: "奇械志动作库"
+  short_description: "按人物、节拍和身法选取武侠表演，预览并导出同步骨骼动画"
+  default_prompt: "用 $fatiao-wuxia-motion 挑选一组双人轻功动作，给我看原速预览，并导出两人同步的 BVH。"
